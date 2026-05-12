@@ -1,0 +1,16 @@
+PODS:
+  - BookStoreNetworking (1.0.0)
+
+DEPENDENCIES:
+  - BookStoreNetworking (from `./LocalPods/BookStoreNetworking`)
+
+EXTERNAL SOURCES:
+  BookStoreNetworking:
+    :path: "./LocalPods/BookStoreNetworking"
+
+SPEC CHECKSUMS:
+  BookStoreNetworking: ce8dd277368444bb173b8abd7faef7c78cdf46d4
+
+PODFILE CHECKSUM: bd9ff4d9c195b4407b66d30b91c2b4ff4bb927b4
+
+COCOAPODS: 1.16.2

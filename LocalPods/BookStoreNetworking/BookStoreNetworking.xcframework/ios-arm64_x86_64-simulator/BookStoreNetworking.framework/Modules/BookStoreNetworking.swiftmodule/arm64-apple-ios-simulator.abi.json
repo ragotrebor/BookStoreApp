@@ -1,0 +1,659 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "BookStoreNetworking",
+    "printedName": "BookStoreNetworking",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BookStoreNetworking",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "APIClient",
+        "printedName": "APIClient",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(baseURL:session:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "APIClient",
+                "printedName": "BookStoreNetworking.APIClient",
+                "usr": "s:19BookStoreNetworking9APIClientC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URLSession",
+                "printedName": "Foundation.URLSession",
+                "hasDefaultArg": true,
+                "usr": "c:objc(cs)NSURLSession"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:19BookStoreNetworking9APIClientC7baseURL7sessionAC10Foundation0F0V_So12NSURLSessionCtcfc",
+            "mangledName": "$s19BookStoreNetworking9APIClientC7baseURL7sessionAC10Foundation0F0V_So12NSURLSessionCtcfc",
+            "moduleName": "BookStoreNetworking",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "request",
+            "printedName": "request(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NetworkRequest",
+                "printedName": "any BookStoreNetworking.NetworkRequest",
+                "usr": "s:19BookStoreNetworking14NetworkRequestP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19BookStoreNetworking9APIClientC7requestyxAA14NetworkRequest_pYaKSeRzlF",
+            "mangledName": "$s19BookStoreNetworking9APIClientC7requestyxAA14NetworkRequest_pYaKSeRzlF",
+            "moduleName": "BookStoreNetworking",
+            "genericSig": "<τ_0_0 where τ_0_0 : Swift.Decodable>",
+            "sugared_genericSig": "<T where T : Swift.Decodable>",
+            "declAttributes": [
+              "Nonisolated",
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:19BookStoreNetworking9APIClientC",
+        "mangledName": "$s19BookStoreNetworking9APIClientC",
+        "moduleName": "BookStoreNetworking",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "NetworkClientProtocol",
+            "printedName": "NetworkClientProtocol",
+            "usr": "s:19BookStoreNetworking21NetworkClientProtocolP",
+            "mangledName": "$s19BookStoreNetworking21NetworkClientProtocolP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "APIError",
+        "printedName": "APIError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "invalidURL",
+            "printedName": "invalidURL",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BookStoreNetworking.APIError.Type) -> BookStoreNetworking.APIError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "APIError",
+                    "printedName": "BookStoreNetworking.APIError",
+                    "usr": "s:19BookStoreNetworking8APIErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BookStoreNetworking.APIError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APIError",
+                        "printedName": "BookStoreNetworking.APIError",
+                        "usr": "s:19BookStoreNetworking8APIErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19BookStoreNetworking8APIErrorO10invalidURLyA2CmF",
+            "mangledName": "$s19BookStoreNetworking8APIErrorO10invalidURLyA2CmF",
+            "moduleName": "BookStoreNetworking"
+          },
+          {
+            "kind": "Var",
+            "name": "invalidResponse",
+            "printedName": "invalidResponse",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BookStoreNetworking.APIError.Type) -> BookStoreNetworking.APIError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "APIError",
+                    "printedName": "BookStoreNetworking.APIError",
+                    "usr": "s:19BookStoreNetworking8APIErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BookStoreNetworking.APIError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APIError",
+                        "printedName": "BookStoreNetworking.APIError",
+                        "usr": "s:19BookStoreNetworking8APIErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19BookStoreNetworking8APIErrorO15invalidResponseyA2CmF",
+            "mangledName": "$s19BookStoreNetworking8APIErrorO15invalidResponseyA2CmF",
+            "moduleName": "BookStoreNetworking"
+          },
+          {
+            "kind": "Var",
+            "name": "decodingError",
+            "printedName": "decodingError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(BookStoreNetworking.APIError.Type) -> BookStoreNetworking.APIError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "APIError",
+                    "printedName": "BookStoreNetworking.APIError",
+                    "usr": "s:19BookStoreNetworking8APIErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "BookStoreNetworking.APIError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "APIError",
+                        "printedName": "BookStoreNetworking.APIError",
+                        "usr": "s:19BookStoreNetworking8APIErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:19BookStoreNetworking8APIErrorO13decodingErroryA2CmF",
+            "mangledName": "$s19BookStoreNetworking8APIErrorO13decodingErroryA2CmF",
+            "moduleName": "BookStoreNetworking"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APIError",
+                "printedName": "BookStoreNetworking.APIError",
+                "usr": "s:19BookStoreNetworking8APIErrorO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "APIError",
+                "printedName": "BookStoreNetworking.APIError",
+                "usr": "s:19BookStoreNetworking8APIErrorO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19BookStoreNetworking8APIErrorO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s19BookStoreNetworking8APIErrorO2eeoiySbAC_ACtFZ",
+            "moduleName": "BookStoreNetworking",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19BookStoreNetworking8APIErrorO9hashValueSivp",
+            "mangledName": "$s19BookStoreNetworking8APIErrorO9hashValueSivp",
+            "moduleName": "BookStoreNetworking",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19BookStoreNetworking8APIErrorO9hashValueSivg",
+                "mangledName": "$s19BookStoreNetworking8APIErrorO9hashValueSivg",
+                "moduleName": "BookStoreNetworking",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19BookStoreNetworking8APIErrorO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s19BookStoreNetworking8APIErrorO4hash4intoys6HasherVz_tF",
+            "moduleName": "BookStoreNetworking",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:19BookStoreNetworking8APIErrorO",
+        "mangledName": "$s19BookStoreNetworking8APIErrorO",
+        "moduleName": "BookStoreNetworking",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "NetworkClientProtocol",
+        "printedName": "NetworkClientProtocol",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "request",
+            "printedName": "request(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NetworkRequest",
+                "printedName": "any BookStoreNetworking.NetworkRequest",
+                "usr": "s:19BookStoreNetworking14NetworkRequestP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:19BookStoreNetworking21NetworkClientProtocolP7requestyqd__AA0D7Request_pYaKSeRd__lF",
+            "mangledName": "$s19BookStoreNetworking21NetworkClientProtocolP7requestyqd__AA0D7Request_pYaKSeRd__lF",
+            "moduleName": "BookStoreNetworking",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : BookStoreNetworking.NetworkClientProtocol, τ_1_0 : Swift.Decodable>",
+            "sugared_genericSig": "<Self, T where Self : BookStoreNetworking.NetworkClientProtocol, T : Swift.Decodable>",
+            "protocolReq": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:19BookStoreNetworking21NetworkClientProtocolP",
+        "mangledName": "$s19BookStoreNetworking21NetworkClientProtocolP",
+        "moduleName": "BookStoreNetworking",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "NetworkRequest",
+        "printedName": "NetworkRequest",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "path",
+            "printedName": "path",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19BookStoreNetworking14NetworkRequestP4pathSSvp",
+            "mangledName": "$s19BookStoreNetworking14NetworkRequestP4pathSSvp",
+            "moduleName": "BookStoreNetworking",
+            "protocolReq": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19BookStoreNetworking14NetworkRequestP4pathSSvg",
+                "mangledName": "$s19BookStoreNetworking14NetworkRequestP4pathSSvg",
+                "moduleName": "BookStoreNetworking",
+                "genericSig": "<τ_0_0 where τ_0_0 : BookStoreNetworking.NetworkRequest>",
+                "sugared_genericSig": "<Self where Self : BookStoreNetworking.NetworkRequest>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "method",
+            "printedName": "method",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19BookStoreNetworking14NetworkRequestP6methodSSvp",
+            "mangledName": "$s19BookStoreNetworking14NetworkRequestP6methodSSvp",
+            "moduleName": "BookStoreNetworking",
+            "protocolReq": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19BookStoreNetworking14NetworkRequestP6methodSSvg",
+                "mangledName": "$s19BookStoreNetworking14NetworkRequestP6methodSSvg",
+                "moduleName": "BookStoreNetworking",
+                "genericSig": "<τ_0_0 where τ_0_0 : BookStoreNetworking.NetworkRequest>",
+                "sugared_genericSig": "<Self where Self : BookStoreNetworking.NetworkRequest>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "parameters",
+            "printedName": "parameters",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:19BookStoreNetworking14NetworkRequestP10parametersSDySSypGSgvp",
+            "mangledName": "$s19BookStoreNetworking14NetworkRequestP10parametersSDySSypGSgvp",
+            "moduleName": "BookStoreNetworking",
+            "protocolReq": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String : Any]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Dictionary",
+                        "printedName": "[Swift.String : Any]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ProtocolComposition",
+                            "printedName": "Any"
+                          }
+                        ],
+                        "usr": "s:SD"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19BookStoreNetworking14NetworkRequestP10parametersSDySSypGSgvg",
+                "mangledName": "$s19BookStoreNetworking14NetworkRequestP10parametersSDySSypGSgvg",
+                "moduleName": "BookStoreNetworking",
+                "genericSig": "<τ_0_0 where τ_0_0 : BookStoreNetworking.NetworkRequest>",
+                "sugared_genericSig": "<Self where Self : BookStoreNetworking.NetworkRequest>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:19BookStoreNetworking14NetworkRequestP",
+        "mangledName": "$s19BookStoreNetworking14NetworkRequestP",
+        "moduleName": "BookStoreNetworking",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

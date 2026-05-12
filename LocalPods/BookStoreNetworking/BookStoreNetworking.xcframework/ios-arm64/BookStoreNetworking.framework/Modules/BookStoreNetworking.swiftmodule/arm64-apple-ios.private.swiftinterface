@@ -1,0 +1,38 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3 effective-5.10 (swiftlang-6.3.0.123.5 clang-2100.0.123.102)
+// swift-module-flags: -target arm64-apple-ios26.4 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BookStoreNetworking
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+final public class APIClient : BookStoreNetworking.NetworkClientProtocol {
+  public init(baseURL: Foundation.URL, session: Foundation.URLSession = .shared)
+  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
+  final nonisolated(nonsending) public func request<T>(_ request: any BookStoreNetworking.NetworkRequest) async throws -> T where T : Swift.Decodable
+  #endif
+  @objc deinit
+}
+public enum APIError : Swift.Error {
+  case invalidURL
+  case invalidResponse
+  case decodingError
+  public static func == (a: BookStoreNetworking.APIError, b: BookStoreNetworking.APIError) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public protocol NetworkClientProtocol {
+  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
+  nonisolated(nonsending) func request<T>(_ request: any BookStoreNetworking.NetworkRequest) async throws -> T where T : Swift.Decodable
+  #endif
+}
+public protocol NetworkRequest {
+  var path: Swift.String { get }
+  var method: Swift.String { get }
+  var parameters: [Swift.String : Any]? { get }
+}
+extension BookStoreNetworking.APIError : Swift.Equatable {}
+extension BookStoreNetworking.APIError : Swift.Hashable {}
